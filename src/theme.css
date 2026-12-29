@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eef1f4;
+  --surface: #ffffff;
+  --surface2: #e6ebef;
+  --text: #16202e;
+  --dim: #5b6b7c;
+  --border: #d3dce4;
+  --accent: #c93a22;
+  --on-accent: #ffffff;
+  --accent-soft: #fbe9e4;
+  --teal: #0e7c6b;
+  --teal-soft: #e0f2ee;
+  --amber: #9a6206;
+  --amber-soft: #fdf0d5;
+  --navy: #16202e;
+  --navy-ink: #f2f5f8;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e141c;
+    --surface: #18222f;
+    --surface2: #1f2c3d;
+    --text: #e8eef4;
+    --dim: #9db0c2;
+    --border: #2c3d50;
+    --accent: #ff7a5c;
+    --on-accent: #2a0f08;
+    --accent-soft: #3a211a;
+    --teal: #3ec9ae;
+    --teal-soft: #12312b;
+    --amber: #f2b84b;
+    --amber-soft: #33270f;
+    --navy: #0a0f16;
+    --navy-ink: #e8eef4;
+  }
+}
+
+body {
+  font-family: "PingFang SC", system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+}
+
+.font-serif-cn {
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
+
+/* KaTeX 公式：长公式左对齐限宽，手机端不溢出裁切 */
+.katex-display {
+  margin: 0.15em 0;
+  text-align: left;
+}
+.katex-display > .katex {
+  text-align: left;
+}
+.katex {
+  font-size: 1.04em;
+}
